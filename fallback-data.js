@@ -9,6 +9,7 @@ window.YALAN_BACKUP = {
       "year": "2022–2026",
       "client": "Digiday Media",
       "role": "Designer / Illustrator / Animator",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139982/editorial.png",
       "short_description": "Selected editorial arts designed for Digiday, worklife and ModernRetail. ",
       "description": "Selected article links:",
@@ -19,7 +20,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "hihit-visual-identity",
@@ -29,6 +32,7 @@ window.YALAN_BACKUP = {
       "year": "",
       "client": "Independent collaboration",
       "role": "Lead Visual Designer",
+      "recognition": "",
       "cover_image": "https://docs.google.com/uc?id=1JbE9lUM9hWA4svQXnd7IZBfhGuwMk71V",
       "short_description": "This is one of the musical instruments that was designed to bring people together. I collaborated with a team searching for sounds made by objects that are easily ignored in our daily lives, \nand we created musical instruments based on our research.",
       "description": "This is one of the musical instruments that was designed to bring people together. I collaborated with a team searching for sounds made by objects that are easily ignored in our daily lives, and we created musical instruments based on our research. As the lead visual designer in the team, I designed the visual identity system, a booklet of user guides, an infographic poster and animated logo. Through this project, we connect people through music, creating an experience that allows people to interact with the instruments as well as other people.\n",
@@ -39,7 +43,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "digiday-experience-packages",
@@ -49,17 +55,20 @@ window.YALAN_BACKUP = {
       "year": "",
       "client": "Digiday Media",
       "role": "Designer / Animator",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139975/chain.png",
       "short_description": "The Chain Game is one of the experience package of the Digiday vertical brands-Modern Retail. Each of the gif file were kept under 1MB for the purpose of optimizing the website performance.",
       "description": "The Chain Game was one of several editorial packages created for Modern Retail, a Digiday Media publication. I worked with the editorial team and contributed to the visual development of each package, following the publication’s existing brand system.\n\nEach package included a lead image and around five animated GIFs. The projects were featured on the homepage and often received strong engagement. To support site performance, each GIF was optimized to stay under 1 MB.\n\nView project: ",
       "credits": "Role:\nDesigner, Animator\nCollaborators:\nArt Director - Ivy Liu\nDesigner - Kevin Kim\n",
       "featured": "TRUE",
-      "order": "2",
+      "order": "5",
       "published": "TRUE",
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "glossy-50",
@@ -69,6 +78,7 @@ window.YALAN_BACKUP = {
       "year": "2022",
       "client": "Glossy / Amazon Ads",
       "role": "Designer / Animator",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791143439/glossy-thumb.png",
       "short_description": "Annual list of honorees of the people who shaped fashion and beauty. Design 50 profile photo banners and social headshots, as well as design and animate icons for each category.",
       "description": "Glossy 50 is an annual list recognizing the people shaping the fashion and beauty industries. For the project, using Glossy 50 2022 as an example, I designed 50 profile banners and social graphics, along with a set of animated category icons.\n\nI also created sizzle reels and animated social content for Glossy’s fashion and beauty events.\n",
@@ -79,7 +89,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "animals-in-classical-music",
@@ -89,6 +101,7 @@ window.YALAN_BACKUP = {
       "year": "",
       "client": "",
       "role": "Illustrator",
+      "recognition": "",
       "cover_image": "https://docs.google.com/uc?id=1ZcZGpZOWJHdchOvjBB4lPUZp5wgr_dsr",
       "short_description": "Poster design for classical music that relates to animals. In this series I was trying to find the form of each animal and deconstructing the body structure.",
       "description": "",
@@ -99,7 +112,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "reel",
@@ -109,6 +124,7 @@ window.YALAN_BACKUP = {
       "year": "2023",
       "client": "",
       "role": "Designer / Animator",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791140010/motion.gif",
       "short_description": "",
       "description": "Timestamps:\n00:01-00:06 Digiday Editorial Art and Animations (00:04 illustration by Simiao Wang)\n00:06-00:10 Glossy Fashion Sizzle Reel and Icons\n00:11-00:13 Worklife brand Sizzle Reel\n00:13-00:16 Token to Play package\n00:17-00:18 BumbleBear logo animation\n00:19-00:22 SAS batting lab UI design\n00:23-00:24 National Geographic Live animation\n00:25 Custom Reel animation\n00:26 Future of TV animation\n00:27-00:29 DPS reel 2023\n00:29-00:30 MR vending machine package (Illustration by Simiao Wang)\n00:31-00:32 Digiday WTF social\n00:33-00:38 Creator Machine package\n\nAfter Effects . Photoshop . Stop Motion . 3ds Max . C4D . Hand Painted Films\nIllustrations",
@@ -119,7 +135,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "sas-batting-lab-ui-design",
@@ -129,17 +147,20 @@ window.YALAN_BACKUP = {
       "year": "2021",
       "client": "SAS / McCann Design / Volvox Labs",
       "role": "UI Designer",
+      "recognition": "2023 Webby Award Winner, People's Voice Award Winner",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791140034/sas.jpg",
       "short_description": "",
-      "description": "I joined Volvox Labs as a UI designer for Batting Lab in 2021. The six-week interactive experience was designed to help students improve their baseball skills through guided practice and feedback.\n\nI developed the visual direction and UI system, from early concepts and client presentations to the final interface. The experience guided users through four stages: Swing Away, Analyze, Collect Data, and Make Adjustments. I also created UI motion studies and prepared the lesson screens as After Effects compositions for animation.\n\nThe project was nominated in two categories at The Webby Awards 2023.",
-      "credits": "Role: Designer\nClient: SAS\nAgency: McCannDesign\nPartner: OBJ\nTechnolgoy Director / Lead Software Engineer: Ben Forest\nCreative Technologist: Matthew Ross\nMotion Designer: Pasakorn Nontananadth\nMotion Designer: Siriphong Tipayakesorn (Preto HF)\nDesigner: Yalan Wen\nPhysical Experience Designer: Zyia Zhang\nFabrication: Max Smith, Benjamin Mosca, AJ Sapala, Ciara Smith\nProducer: Gilad Dor",
+      "description": "I joined Volvox Labs as a UI designer for The Batting Lab in 2021, a six-week interactive learning experience designed to help students improve their baseball skills through data-driven practice and feedback.\n\nI developed the visual direction and UI system, from initial concept exploration and client presentations to final interface design. The experience guided users through four stages: Swing Away, Analyze, Collect Data, and Make Adjustments. I also developed UI motion studies and prepared lesson screens in After Effects for animation.\n\nThe project won both the Webby Award and the People's Voice Award in Learning & Education at the 2023 Webby Awards.",
+      "credits": "Client: SAS\nAgency: McCannDesign\nPartner: OBJ\nTechnolgoy Director / Lead Software Engineer: Ben Forest\nCreative Technologist: Matthew Ross\nMotion Designer: Pasakorn Nontananadth\nMotion Designer: Siriphong Tipayakesorn (Preto HF)\nDesigner: Yalan Wen\nPhysical Experience Designer: Zyia Zhang\nFabrication: Max Smith, Benjamin Mosca, AJ Sapala, Ciara Smith\nProducer: Gilad Dor",
       "featured": "TRUE",
-      "order": "5",
+      "order": "2",
       "published": "TRUE",
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "Batting Lab UI Design",
+      "password": ""
     },
     {
       "slug": "bumblebear-games-visual-design",
@@ -149,6 +170,7 @@ window.YALAN_BACKUP = {
       "year": "2020–present",
       "client": "BumbleBear Games",
       "role": "Visual Designer",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139980/bb.png",
       "short_description": "BumbleBear Games is an award-winning independent arcade game company. Since 2020, I’ve worked as the main designer with the marketing team designing event visual, logo animation, new website design, email template design, etc.",
       "description": "BumbleBear Games is an award-winning independent arcade game studio. Since 2020, I have worked as the primary designer supporting its marketing team across event visuals, logo animation, website design, email templates, and brand materials.\n\nMy role was to extend the studio’s playful arcade identity across different formats while keeping each piece clear and recognizable. I used pixel art, bold colors, and game-inspired motion to connect the brand’s marketing with the experience of its games.",
@@ -159,16 +181,19 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "BumbleBear Games Design",
+      "password": ""
     },
     {
       "slug": "national-geo-live-animation",
-      "title": "National Geo Live animation",
+      "title": "National Geo Live Animation",
       "section": "Design",
       "category": "Motion Graphics",
       "year": "",
       "client": "National Geographic Live / Alizé Carrère",
       "role": "Designer / Animator",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139976/map.png",
       "short_description": "Pitch deck series of animation for National Geographic Explorer Alizé Carrère. I animated data of CO2 and temperature graphics as well as earth animation for the Adaptation series.",
       "description": "Adaptation is a PBS documentary series by National Geographic Explorer Alizé Carrère, exploring how communities respond to climate change.\n\nI first created motion graphics for the project pitch, including CO₂ and temperature data visualizations and an animated sequence of the Earth. For the final series, I animated chalkboard-style explanation sequences featured in Episodes 1 and 3, turning scientific information into clear and accessible visuals.",
@@ -179,7 +204,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "the-water-dancer",
@@ -189,6 +216,7 @@ window.YALAN_BACKUP = {
       "year": "",
       "client": "One World / Random House / Wix",
       "role": "Animator / UI Designer",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139979/water.png",
       "short_description": "The landing page is designed for a novel written by award-winning author Ta-Nehisi Coates. My concept is built upon the mysterious and beautiful journey the young Hiram Walker had.",
       "description": "This landing page was created for The Water Dancer, a novel by award-winning author Ta-Nehisi Coates. The concept centered on revelation and discovery, reflecting the mysterious journey of its protagonist, Hiram Walker.\n\nI developed the visual direction and created a series of animations that served as the page’s main storytelling elements. The result was a focused digital experience that introduced the atmosphere of the novel through image and motion.",
@@ -199,7 +227,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "weather-visualization-2019",
@@ -209,6 +239,7 @@ window.YALAN_BACKUP = {
       "year": "2019",
       "client": "",
       "role": "Creative Technologist",
+      "recognition": "",
       "cover_image": "https://docs.google.com/uc?id=1OLU_z0hErwXktMeeS9RgYfvdE_dDaNaq",
       "short_description": "",
       "description": "This is an experiment to turn weather into abstract forms which allows people to compare weather conditions between two citys. \nThe real-time weather data visualization was wrote with Processing and built into the website.\n",
@@ -219,7 +250,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "wizard-map",
@@ -229,6 +262,7 @@ window.YALAN_BACKUP = {
       "year": "",
       "client": "",
       "role": "Designer",
+      "recognition": "",
       "cover_image": "https://yalanwen.com/img/sitemap.png",
       "short_description": "2018 Interface Idea: The map helps you categorize things in different places. ",
       "description": "",
@@ -239,7 +273,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "this-website",
@@ -249,6 +285,7 @@ window.YALAN_BACKUP = {
       "year": "2020–2023",
       "client": "",
       "role": "Designer / Developer",
+      "recognition": "",
       "cover_image": "https://docs.google.com/uc?id=1HIEVfnWu0DakZM8eTdG_xPCbl7NasDMW",
       "short_description": "",
       "description": "",
@@ -259,7 +296,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/digitalprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "im-thinking-what-im-thinking",
@@ -269,6 +308,7 @@ window.YALAN_BACKUP = {
       "year": "2020",
       "client": "",
       "role": "Art Direction / Visual Designer / Creative Technologist",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791140177/itwit-02.jpg",
       "short_description": "The interactive immersive installation, I’m thinking what I am thinking, resembles a diagrammatic huge brain processing everyday data. The environment combines sound and generative graphics, creating a subconscious experience for the visitor that calls on their intuition and cognition.",
       "description": "The interactive immersive installation, I’m thinking what I am thinking, resembles a diagrammatic huge brain processing everyday data. The environment combines sound and generative graphics, creating a subconscious experience for the visitor that calls on their intuition and cognition. It asks the question, ‘Are we completely conscious of our thinking patterns when making a decision?’\nThe computer find the synonym of “Thinking”, and then keep finding the synonym of the synonym.",
@@ -279,7 +319,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "space dimension: 4m*4m*4m",
-      "Medium": "Immersive Installation, Computer generative graphics"
+      "Medium": "Immersive Installation, Computer generative graphics",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "house-with-a-window",
@@ -289,9 +331,10 @@ window.YALAN_BACKUP = {
       "year": "2021",
       "client": "",
       "role": "Artist",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139977/a-hwaw.png",
       "short_description": "This piece was made during the art residency on Governor Island, New York, in 2021. I collected photos of manhattan taken from different angles and started to paint a landscape with pixels.",
-      "description": "This piece was made during the art residency on Governor Island, New York, in 2021. I collected photos of manhattan taken from different angles and started to paint a landscape with pixels.\nThe landscapes were subtly shown behind a window, projected on a life-sized wooden house. They were cut, destructed, and merged as time passing, compared to the real window behind the installation, it's subjective, distorted, and more of a dreamlike experience.\nThe installation itself plays with the idea of duality -- the world on the surface and behind the interpretation. It depicts the impulse of finding a truth beyond the realm of our current reality. \n\n",
+      "description": "This piece was created during an artist residency on Governors Island, New York, in 2021. I collected photographs of Manhattan from different angles and used pixels to create a landscape.\n\nThe landscapes were subtly projected onto a life-sized wooden house, appearing behind a window. Over time, the images were cut apart, distorted, and merged. Compared to the actual view through the window behind the installation, the projected landscapes became subjective, fragmented, and dreamlike.\n\nThe installation explores the idea of duality—the world as it appears and the world as we interpret it. It reflects our desire to find a truth beyond what we perceive as reality.",
       "credits": "Collaborated with artist - Kraig Blue",
       "featured": "TRUE",
       "order": "3",
@@ -299,7 +342,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": "Wood, digital projection"
+      "Medium": "Wood, digital projection",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "cascade",
@@ -309,9 +354,10 @@ window.YALAN_BACKUP = {
       "year": "2022",
       "client": "",
       "role": "Artist",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139981/a-cascade.png",
       "short_description": "Cascade was shown at CADAF Art Fair 2022 in NYC Web3 Gallery. It is an experimental film based on the imagery of ripple, deep sea, and cascade effects.",
-      "description": "Cascade was shown at CADAF Art Fair 2022 in NYC Web3 Gallery. It is an experimental film based on the imagery of ripple, deep sea, and cascade effects.\nWhile the ripples react to the audio, the color translates subtly from one to another, rippling and covering through other colors.",
+      "description": "Cascade was shown at CADAF Art Fair 2022 in NYC Web3 Gallery. It is an experimental film inspired by the imagery of ripples, the deep sea, and cascading movements.\n\nAs the ripples react to sound, the scene shifts to ripples being washed away as the sound grows lower and deeper. Colors subtly transition from one to another, rippling, overlapping, and blending together.",
       "credits": "",
       "featured": "TRUE",
       "order": "4",
@@ -319,7 +365,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "1920*1080",
-      "Medium": "Audio-reactive generative video"
+      "Medium": "Audio-reactive generative video",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "room-view",
@@ -329,9 +377,10 @@ window.YALAN_BACKUP = {
       "year": "2020",
       "client": "",
       "role": "Artist",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139976/a-roomview2.png",
       "short_description": "Room View is a piece documenting the view outside of my room in Manhattan, from April to March 2020. I recorded the sound during 30 days of quarantine (including radio, sirens, people clapping for the essential workers, etc.), and several views of the Chrysler Building in different weather conditions.",
-      "description": "Room View is a piece documenting the view outside of my room in Manhattan, from April to March 2020. I recorded the sound during 30 days of quarantine (including radio, sirens, people clapping for the essential workers, etc.), and several views of the Chrysler Building in different weather conditions. The melting of photographs or videos is triggered by the sounds. Depicting the state of mind when I was absorbed by the view, quiet and slow. As time passed by, the sound became a way I rely on to know what is happening outside my room - in the real world.",
+      "description": "Room View documents the view outside my window in Manhattan during the COVID-19 lockdown in 2020. Over 30 days of quarantine, I recorded sounds from my window, including radio broadcasts, sirens, and people clapping for essential workers, along with views of the Chrysler Building under different weather conditions.\n\nThe recorded sounds trigger the melting and distortion of photographs and videos, reflecting my state of mind as I became absorbed in the view; it was quiet, slow, and isolated.\n\nAs time passed, sound became my way of understanding what was happening beyond my room, in the outside world.",
       "credits": "",
       "featured": "TRUE",
       "order": "5",
@@ -339,7 +388,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "720*1280",
-      "Medium": "Audio-reactive generative video"
+      "Medium": "Audio-reactive generative video",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "scan",
@@ -349,9 +400,10 @@ window.YALAN_BACKUP = {
       "year": "2019",
       "client": "",
       "role": "Artist",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791139977/a-scan.png",
       "short_description": "Scan is the genrated piece after a performance act in 2019. It was inspired by an accident I encountered at the time.",
-      "description": "Scan is the genrated piece after a performance act in 2019. It was inspired by an accident I encountered at the time. After my arm was injured, I barely remember the details of the accident. Through this work, I’d like to explore the relationship between our body memory and the memory we filled up with our own imaginations. As the strips reveal the scar, the memory of the event is not clear anymore, it’s replaced by our own interpretation. ",
+      "description": "Scan is a generative work developed from a performance in 2019. It was inspired by an accident in which I injured my arm but could barely remember what had happened.\n\nThrough this work, I explore the relationship between bodily memory and the memories we reconstruct through imagination. As strips gradually reveal the scar, the memory of the accident becomes increasingly unclear, replaced by our own interpretations.",
       "credits": "",
       "featured": "TRUE",
       "order": "6",
@@ -359,7 +411,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": "Graphic created from a generative performance using the injured hand as part of the controller"
+      "Medium": "Graphic created from a generative performance using the injured hand as part of the controller",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "end-of-the-summer",
@@ -369,9 +423,10 @@ window.YALAN_BACKUP = {
       "year": "2021",
       "client": "",
       "role": "Artist",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791140032/eots-2.jpg",
       "short_description": "End of the Summer, installed in one of the old house on Governors Island, assembles a green carpet and a wooden stool with a customized interactive system. The installation invite people to take off their shoes, step on the carpet and experience the cicadas sounds while they sit on the stool.",
-      "description": "End of the Summer, installed in one of the old house on Governors Island, assembles a green carpet and a wooden stool with a customized interactive system. The installation invite people to take off their shoes, step on the carpet and experience the cicadas sounds while they sit on the stool. While the natural sound of outdoor and the sound from indoor merged, a special sensation is created by the visiter and the surrounding. \nThe installation uses continuous sound from nature, bringing visitor's attention to the special atmosphere in the room.",
+      "description": "End of the Summer was installed in an old house on Governors Island. The installation combines a green carpet, a wooden stool, and a custom interactive system.\n\nVisitors are invited to take off their shoes, step onto the carpet, and sit on the stool while listening to the sounds of cicadas. As the sounds of nature blend with the surrounding environment, the installation creates a sensory experience that draws attention to the atmosphere of the room.",
       "credits": "",
       "featured": "TRUE",
       "order": "7",
@@ -379,7 +434,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": "Site specific interactive installation"
+      "Medium": "Site specific interactive installation",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "sun-and-moon",
@@ -389,6 +446,7 @@ window.YALAN_BACKUP = {
       "year": "2019",
       "client": "",
       "role": "Artist",
+      "recognition": "",
       "cover_image": "https://drive.google.com/uc?id=1c8dsrVXeIywzS-KZWNPGM8wXEpJxX7ob",
       "short_description": "2019 Interactive installation buit with Arduino based touch board and touchdesigner. Category\nPhysical Computing .",
       "description": "2019 Interactive installation buit with Arduino based touch board and touchdesigner.\nCategory\nPhysical Computing . Arduino-Based Touch Board . Interactive installation",
@@ -399,7 +457,9 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "drifting",
@@ -409,9 +469,10 @@ window.YALAN_BACKUP = {
       "year": "2018",
       "client": "",
       "role": "Artist",
-      "cover_image": "https://drive.google.com/uc?id=1zWajl0rt_vWpyeAtdv-jJNhpXWju_gP9",
+      "recognition": "",
+      "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791140026/drifting_cover.png",
       "short_description": "The project explores the idea of how our brain is effected by the surrounding environment. The foam head was taken with me during my visit to Boston.",
-      "description": "The project explores the idea of how our brain is effected by the surrounding environment. The foam head was taken with me during my visit to Boston. I collected video and audio of each spot I went, and then played with the prospective of the view from the head. \nCategory\n2018 VDMX projection mapping",
+      "description": "This project explores how our surroundings influence the way we think and perceive the world.\n\nI brought a foam head with me on a trip to Boston, collecting video and audio recordings from each location I visited. I then experimented with projecting these recordings onto the head, exploring how our perception of a place changes through different perspectives.",
       "credits": "",
       "featured": "FALSE",
       "order": "",
@@ -419,47 +480,216 @@ window.YALAN_BACKUP = {
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "TRUE",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "VDMX, Projection Mapping",
+      "short title": "",
+      "password": "TRUE"
     },
     {
       "slug": "paintings",
-      "title": "paintings",
+      "title": "Paintings",
       "section": "Art",
       "category": "Painting/Drawing",
       "year": "",
       "client": "",
       "role": "Artist",
-      "cover_image": "https://drive.google.com/file/d/1wX1UU9Q8oUqzEsa8sbl4AndkPY69qnGX/view?usp=drive_link",
-      "short_description": "All other paintings",
-      "description": "All other paintings",
+      "recognition": "",
+      "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791562422/YWen_thoughts_painting_2024.jpg",
+      "short_description": "selected paintings",
+      "description": "selected paintings",
       "credits": "",
-      "featured": "",
-      "order": "1",
+      "featured": "TRUE",
+      "order": "9",
       "published": "TRUE",
       "source_url": "https://yalanwen.com/artprojects.html",
       "needs_review": "",
       "Dimensions": "",
-      "Medium": "Oil on canvas"
+      "Medium": "Oil on canvas",
+      "short title": "",
+      "password": ""
     },
     {
       "slug": "4066-62-62",
       "title": "(4066.62, 62)",
       "section": "Design",
       "category": "Media Installation",
-      "year": "2026",
+      "year": "2024",
       "client": "",
-      "role": "",
+      "role": "Visual designer, 3d modeling, UI designer",
+      "recognition": "",
       "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791326852/exhibition1.jpg",
       "short_description": "4066.62, 62 traces the journey of a Tai-Japanese Hakka soldier from Guanxi to Siberia during WWII. Through deformed houses shaped by distance and time, the project explores how our sense of home changes through migration and return.",
       "description": "4066.62, 62 is a community-based project that traces the story of Lai Xingyang, a Tai-Japanese Hakka soldier from Guanxi, Taiwan, who was captured by the Soviet Union and sent to Siberia during WWII. The title refers to the distance between Lai and his hometown, and the 62 months he spent away before finally returning home.\n\nThe project transforms stories of migration into a series of deformed houses, using distance and time to visualize how the idea of “home” shifts through departure and return. Through an interactive website and physical installation, participants are invited to contribute their own journeys and memories of leaving and coming home.\nAs a co-creator of the project, I contributed to the concept development and research, and led the visual direction, web design, and 3D modeling of the installation.",
-      "credits": "",
+      "credits": "Collaborators:\nI hao, Liao\nMunus, Shih",
       "featured": "TRUE",
       "order": "14",
       "published": "",
       "source_url": "",
       "needs_review": "",
       "Dimensions": "",
-      "Medium": ""
+      "Medium": "",
+      "short title": "",
+      "password": ""
+    },
+    {
+      "slug": "4066-62-62",
+      "title": "(4066.62, 62)",
+      "section": "Art",
+      "category": "Media Installation",
+      "year": "2024",
+      "client": "",
+      "role": "Visaul Artist, in collaboration with I hao, Liao & Munus Shih",
+      "recognition": "",
+      "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791326852/exhibition1.jpg",
+      "short_description": "4066.62, 62 traces the journey of a Tai-Japanese Hakka soldier from Guanxi to Siberia during WWII. Through deformed houses shaped by distance and time, the project explores how our sense of home changes through migration and return.",
+      "description": "4066.62, 62 is a community-based project that traces the story of Lai Xingyang, a Tai-Japanese Hakka soldier from Guanxi, Taiwan, who was captured by the Soviet Union and sent to Siberia during WWII. The title refers to the distance between Lai and his hometown, and the 62 months he spent away before finally returning home.\n\nThe project transforms stories of migration into a series of deformed houses, using distance and time to visualize how the idea of “home” shifts through departure and return. Through an interactive website and physical installation, participants are invited to contribute their own journeys and memories of leaving and coming home.\nAs a co-creator of the project, I contributed to the concept development and research, and led the visual direction, web design, and 3D modeling of the installation.",
+      "credits": "Collaborators:\nI hao, Liao\nMunus, Shih",
+      "featured": "TRUE",
+      "order": "14",
+      "published": "",
+      "source_url": "",
+      "needs_review": "",
+      "Dimensions": "",
+      "Medium": "Mixed Media Installation (Role: Visaul Artist, in collaboration with I hao, Liao & Munus Shih)",
+      "short title": "",
+      "password": ""
+    },
+    {
+      "slug": "guest-stop",
+      "title": "(Guest Stop)  In Transit",
+      "section": "Art",
+      "category": "Media Installation",
+      "year": "2025",
+      "client": "",
+      "role": "Artist, in collaboration with Munus Shih",
+      "recognition": "",
+      "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792431279/PC170656.jpg",
+      "short_description": "",
+      "description": "Guest Stop (In Transit) 客站：轉運中 draws from our experiences growing up Hakka Taiwanese. The name Ha-kka (客家), meaning “guest families”, speaks to a history of migration and living between cultures. Growing up, we spoke Hakka with our grandparents, Mandarin with our parents, and later English in our lives abroad. Moving between these languages became part of how we understood our own identities.\n\nThe installation turns the gallery into a waiting room, somewhere between departure and arrival. Three-channel video and surround sound bring together voices in Hakka, Mandarin, and English, sharing stories of childhood, migration, and home. Subtitles appear on LED screens like airport departure boards, while stairs, curtains, and objects in Hakka Blue shape the space where visitors can sit, listen, and wait.\n",
+      "credits": "Collaborators:\nMunus, Shih",
+      "featured": "TRUE",
+      "order": "",
+      "published": "",
+      "source_url": "",
+      "needs_review": "",
+      "Dimensions": "",
+      "Medium": "Mixed Media Installation (Role: Artist, in collaboration with Munus Shih)",
+      "short title": "",
+      "password": ""
+    },
+    {
+      "slug": "oshi",
+      "title": "Open Source Hakka: BINGO",
+      "section": "Art",
+      "category": "Participatory art project",
+      "year": "2026",
+      "client": "",
+      "role": "Artist, in collaboration with Munus Shih",
+      "recognition": "",
+      "cover_image": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792594549/20260813_A_Story_That_Lives_Within_US-Ada_-_Volume_2_opening-243.jpg",
+      "short_description": "",
+      "description": "What does it mean to be Hakka? Can anyone be Hakka?\n\nTaiwan’s Hakka Affairs Council defines a Hakka person as someone of Hakka ancestry or with Hakka connections who identifies as Hakka. But what actually makes someone Hakka? Is it family history, language, food, or simply how they identify themselves?\n\nBorrowing the idea of open source from software culture, we started to think about Hakka identity as something that could be shaped by the people who participate in it, rather than something defined only by ancestry.\n\nWe collected different ideas of what it means to be Hakka from people of various backgrounds and generations, and turned them into bingo cards. Each square represents a different way of understanding Hakka identity. During the workshops, participants added their own ideas, played bingo, and exchanged stories.\n\nSome definitions overlap, while others contradict each other. Through the game, we wanted to see what happens when people are invited to question, share, and even change the way a cultural identity is defined.",
+      "credits": "Collaborators:\nMunus, Shih",
+      "featured": "TRUE",
+      "order": "",
+      "published": "",
+      "source_url": "",
+      "needs_review": "",
+      "Dimensions": "",
+      "Medium": "Mixed Media Installation (Role: Artist, in collaboration with Munus Shih)",
+      "short title": "",
+      "password": ""
+    },
+    {
+      "slug": "Fire",
+      "title": "Interactive Installation, video",
+      "section": "Art",
+      "category": "",
+      "year": "2023",
+      "client": "",
+      "role": "",
+      "recognition": "",
+      "cover_image": "",
+      "short_description": "",
+      "description": "",
+      "credits": "",
+      "featured": "",
+      "order": "",
+      "published": "",
+      "source_url": "",
+      "needs_review": "",
+      "Dimensions": "",
+      "Medium": "",
+      "short title": "",
+      "password": ""
+    },
+    {
+      "slug": "Ephemeral Echoes: I",
+      "title": "Video Art",
+      "section": "Art",
+      "category": "60\" x 80\"",
+      "year": "2024",
+      "client": "",
+      "role": "",
+      "recognition": "",
+      "cover_image": "",
+      "short_description": "",
+      "description": "",
+      "credits": "",
+      "featured": "",
+      "order": "",
+      "published": "",
+      "source_url": "",
+      "needs_review": "",
+      "Dimensions": "",
+      "Medium": "",
+      "short title": "",
+      "password": ""
+    },
+    {
+      "slug": "Bouquet of Hope",
+      "title": "acrylic on cardboard 49x49\"",
+      "section": "Art",
+      "category": "",
+      "year": "2025",
+      "client": "",
+      "role": "",
+      "recognition": "",
+      "cover_image": "",
+      "short_description": "",
+      "description": "",
+      "credits": "",
+      "featured": "",
+      "order": "",
+      "published": "",
+      "source_url": "",
+      "needs_review": "",
+      "Dimensions": "",
+      "Medium": "",
+      "short title": "",
+      "password": ""
+    },
+    {
+      "slug": "Reinvention",
+      "title": "bike wheel, branch, leaves, copper, wire",
+      "section": "Art",
+      "category": "17\"*17\"",
+      "year": "2025",
+      "client": "",
+      "role": "",
+      "recognition": "",
+      "cover_image": "",
+      "short_description": "",
+      "description": "",
+      "credits": "",
+      "featured": "",
+      "order": "",
+      "published": "",
+      "source_url": "",
+      "needs_review": "",
+      "Dimensions": "",
+      "Medium": "",
+      "short title": "",
+      "password": ""
     }
   ],
   "media": [
@@ -1276,7 +1506,7 @@ window.YALAN_BACKUP = {
     {
       "project_slug": "drifting",
       "type": "image",
-      "url": "https://drive.google.com/uc?id=1zWajl0rt_vWpyeAtdv-jJNhpXWju_gP9",
+      "url": "",
       "caption": "",
       "order": "1",
       "source_host": "Google Drive (migrate)",
@@ -1298,18 +1528,198 @@ window.YALAN_BACKUP = {
       "type": "image",
       "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791327032/guansi.png",
       "caption": "",
+      "order": "8",
+      "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "4066-62-62",
+      "type": "video_loop",
+      "url": "https://res.cloudinary.com/ez4bug1c/video/upload/v1791327427/website.mp4",
+      "caption": "",
+      "order": "2",
+      "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "4066-62-62",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791327424/research.jpg",
+      "caption": "",
+      "order": "3",
+      "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "4066-62-62",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791327423/process.jpg",
+      "caption": "",
+      "order": "4",
+      "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "4066-62-62",
+      "type": "video_loop",
+      "url": "https://res.cloudinary.com/ez4bug1c/video/upload/v1791327423/code.mp4",
+      "caption": "",
+      "order": "5",
+      "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "4066-62-62",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791328797/iteration.png",
+      "caption": "",
+      "order": "6",
+      "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "4066-62-62",
+      "type": "video_loop",
+      "url": "https://res.cloudinary.com/ez4bug1c/video/upload/v1791327425/data.mp4",
+      "caption": "",
+      "order": "7",
+      "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "4066-62-62",
+      "type": "video_loop",
+      "url": "https://res.cloudinary.com/ez4bug1c/video/upload/v1791327429/scene.mp4",
+      "caption": "",
       "order": "1",
       "source_host": "Cloudinary",
       "migration_status": "",
       "layout": ""
     },
     {
-      "project_slug": "4066-62-63",
+      "project_slug": "4066-62-62",
       "type": "video_loop",
-      "url": "https://res.cloudinary.com/ez4bug1c/video/upload/v1791327427/website.mp4",
+      "url": "https://res.cloudinary.com/ez4bug1c/video/upload/v1791327428/process-2.mp4",
       "caption": "",
-      "order": "2",
+      "order": "9",
       "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "4066-62-62",
+      "type": "video_loop",
+      "url": "https://res.cloudinary.com/ez4bug1c/video/upload/v1791327426/installation.mp4",
+      "caption": "",
+      "order": "10",
+      "source_host": "Cloudinary",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "guest-stop",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792431325/20251218_A_Story_That_Lives_Within_US-Ada_opening-34.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "guest-stop",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792431278/PC170650.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "guest-stop",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792431275/PC170701.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "guest-stop",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792431335/20251218_A_Story_That_Lives_Within_US-Ada_opening-8.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "guest-stop",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792431278/PC170692.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "oshi",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792594551/20260813_A_Story_That_Lives_Within_US-Ada_-_Volume_2_opening-207.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "oshi",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792594544/OSHI-mail.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "oshi",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792594542/oshi-workshop.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "oshi",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792594539/oshi-workshop2.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "layout": ""
+    },
+    {
+      "project_slug": "oshi",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792594539/oshi-workshop3.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
       "migration_status": "",
       "layout": ""
     }
@@ -1559,69 +1969,175 @@ window.YALAN_BACKUP = {
       "label": "",
       "url": "mailto:ywen5@sva.edu",
       "order": "4"
+    },
+    {
+      "project_slug": "room-view",
+      "type": "article",
+      "label": "ACM Digital Library",
+      "url": "https://dl.acm.org/doi/10.1145/3414686.3427122",
+      "order": ""
+    },
+    {
+      "project_slug": "im-thinking-what-im-thinking",
+      "type": "article",
+      "label": "ACM Digital Library",
+      "url": "https://dl.acm.org/doi/10.1145/3414686.3427124",
+      "order": ""
     }
   ],
   "paintings": [
     {
       "project_slug": "paintings",
       "type": "image",
-      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1790954749/Yalan_Wen_04.jpg",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791562035/Yalan_Orquevaux.jpg",
       "caption": "",
       "order": "1",
       "source_host": "Google Drive (migrate)",
       "migration_status": "",
-      "title": "Room View",
-      "year": "2024",
+      "title": "Chateau d'Orquevaux ",
+      "year": "2023",
       "medium": "Oil on canvas",
-      "dimensions": "24 × 36 in",
+      "dimensions": "24 × 24 in",
       "show": "TRUE"
     },
     {
       "project_slug": "paintings",
       "type": "image",
-      "url": "https://yalanwen.com/img/ngl/river.png",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791562231/Yalan-Growing.jpg",
       "caption": "",
       "order": "2",
       "source_host": "Google Drive (migrate)",
       "migration_status": "",
-      "title": "",
-      "year": "",
-      "medium": "",
+      "title": "Growing",
+      "year": "2026",
+      "medium": "Acrylic on canvas",
+      "dimensions": "18 x 24 in",
+      "show": "TRUE"
+    },
+    {
+      "project_slug": "paintings",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791561972/Yalan_RoomSeries.jpg",
+      "caption": "",
+      "order": "3",
+      "source_host": "Google Drive (migrate)",
+      "migration_status": "",
+      "title": "Room Series 2023",
+      "year": "2023",
+      "medium": "Acrylic on canvas",
+      "dimensions": "20\"x16\"",
+      "show": "TRUE"
+    },
+    {
+      "project_slug": "paintings",
+      "type": "image",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1791562889/YWen_inthegarden_painting_2025.jpg",
+      "caption": "",
+      "order": "",
+      "source_host": "",
+      "migration_status": "",
+      "title": "Winter in the garden, Spring in the garden",
+      "year": "2025",
+      "medium": "Acrylic on canvas",
       "dimensions": "",
       "show": "TRUE"
     },
     {
       "project_slug": "paintings",
       "type": "image",
-      "url": "https://yalanwen.com/img/art/cascade.png",
+      "url": "https://res.cloudinary.com/ez4bug1c/image/upload/v1792074780/YWen_inspiration_painting_2023.jpg",
       "caption": "",
-      "order": "3",
-      "source_host": "Google Drive (migrate)",
+      "order": "",
+      "source_host": "",
       "migration_status": "",
-      "title": "",
-      "year": "",
-      "medium": "",
-      "dimensions": "",
+      "title": "Inspiration ",
+      "year": "2023",
+      "medium": "Oil on canvas",
+      "dimensions": "71 x 71 in",
       "show": "TRUE"
     }
   ],
   "contentOrder": [
     {
       "slug": "digiday-editorial-arts",
-      "order": "images,description,links"
+      "content_order": "images,description,links"
+    },
+    {
+      "slug": "sas-batting-lab-ui-design",
+      "content_order": "description,links,images"
+    },
+    {
+      "slug": "4066-62-62",
+      "content_order": "description,images,links"
+    },
+    {
+      "slug": "im-thinking-what-im-thinking",
+      "content_order": "description,images,links"
+    },
+    {
+      "slug": "house-with-a-window",
+      "content_order": "description,images,links"
+    },
+    {
+      "slug": "cascade",
+      "content_order": "description,images,links"
+    },
+    {
+      "slug": "room-view",
+      "content_order": "description,images,links"
+    },
+    {
+      "slug": "scan",
+      "content_order": "description,images,links"
+    },
+    {
+      "slug": "end-of-the-summer",
+      "content_order": "description,images,links"
+    },
+    {
+      "slug": "guest-stop",
+      "content_order": "description,images,links"
+    },
+    {
+      "slug": "oshi",
+      "content_order": "description,images,links"
     }
   ],
   "about": {
-    "bio": "Yalan Wen 温雅嵐 is a Taiwanese artist and designer based in New York City. Working across painting, computational imagery, media installations, and motion , her practice draws from close observations of nature to explore subtle emotions and philosophical questions beneath the surface.\n\nWith a foundation in graphic design, she further developed her visual language through the MFA Computer Arts program at the School of Visual Arts. She has presented her practice at EVA London, Queens College at the City University of New York, and the School of Visual Arts.\n\nHer work has been exhibited internationally at CADAF Art Fair, the SIGGRAPH Asia Art Gallery, Kaohsiung Museum of Fine Arts, CultureHub’s Re-Fest, Crossing Art Gallery, Valid World Hall Gallery, and West Harlem Art Fund on Governors Island. She was a 2025-26 Artist Fellow at the National Arts Club.",
+    "bio": "Yalan Wen 温雅嵐 is a Taiwanese artist and designer based in New York City. Working across painting, computational imagery, media installations, and motion, her practice draws from close observations of nature to explore subtle emotions and philosophical questions beneath the surface.\n\nWith a foundation in graphic design, she further developed her visual language through the MFA Computer Arts program at the School of Visual Arts. She has presented her practice at EVA London, Queens College at the City University of New York, and the School of Visual Arts.\n\nHer work has been exhibited internationally at CADAF Art Fair, the SIGGRAPH Asia Art Gallery, Kaohsiung Museum of Fine Arts, CultureHub’s Re-Fest, Crossing Art Gallery, Valid World Hall Gallery, and West Harlem Art Fund on Governors Island. She was a 2025-26 Artist Fellow at the National Arts Club.",
     "cvLabel": "ARTIST CV ↓",
     "cvUrl": "https://docs.google.com/document/d/1G1lPUZSIjBGugRj2SBBAOe_W6zxHeG76/edit?usp=sharing&ouid=108871304742083947256&rtpof=true&sd=true",
     "press": [
-      {"title":"NAC-In the Studio with Artist Fellow Yalan Wen","url":"https://www.youtube.com/watch?v=mrvXjWPNOzU&xstg=CAMSEBUJ_b-oH-PhF0yjBgaukzY%3D","featured":true},
-      {"title":"10 Questions with Yalan Wen","url":"https://www.google.com/search?q=yalan+wen&oq=yalan+wen&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MggIARAAGBYYHjIICAIQABgWGB4yCAgDEAAYFhgeMgYIBBBFGDwyBggFEEUYQTIGCAYQRRg8MgYIBxBFGEHSAQgyMzM3ajBqNKgCALACAQ&sourceid=chrome&source=chrome.ob&ie=UTF-8#:~:text=INTERVIEW%20with%20Yalan%20Wen%20%2D%20Al,%E2%80%BA%20artist%2Dinterviews%20%E2%80%BA%20yalan%2Dwen...","featured":true},
-      {"title":"Fictional Characters Evoke Memories: 17 Artists Present Stories of Taiwanese Immigrants from the 1980s and 1990s","url":"https://www.worldjournal.com/wj/story/121390/9694611","featured":false},
-      {"title":"We catch up with designer Yalan Wen","url":"https://www.grafik.net/we-catch-up-with-designer-yalan-wen/","featured":true},
-      {"title":"Editors’ Picks: 12 Events for Your Art Calendar This Week, From a History of Christo in New York to a Spooky Mausoleum Tour","url":"https://news.artnet.com/art-world/editors-picks-october-26-2021-2016060?utm_source=chatgpt.com","featured":true},
-      {"title":"Beyond the Canvas: Yalan Wen’s Visionary Integration of Technology and Traditional Art Forms","url":"https://1883magazine.com/beyond-the-canvas-yalan-wens-visionary-integration-of-technology-and-traditional-art-forms/?utm_source=chatgpt.com","featured":true}
+      {
+        "title": "NAC-In the Studio with Artist Fellow Yalan Wen",
+        "url": "https://www.youtube.com/watch?v=mrvXjWPNOzU&xstg=CAMSEBUJ_b-oH-PhF0yjBgaukzY%3D",
+        "featured": true
+      },
+      {
+        "title": "10 Questions with Yalan Wen",
+        "url": "https://www.altiba9.com/artist-interviews/yalan-wen-installation-new-media-video",
+        "featured": true
+      },
+      {
+        "title": "Fictional Characters Evoke Memories: 17 Artists Present Stories of Taiwanese Immigrants from the 1980s and 1990s",
+        "url": "https://www.worldjournal.com/wj/story/121390/9694611",
+        "featured": false
+      },
+      {
+        "title": "We catch up with designer Yalan Wen",
+        "url": "https://www.grafik.net/we-catch-up-with-designer-yalan-wen/",
+        "featured": true
+      },
+      {
+        "title": "Editors’ Picks: 12 Events for Your Art Calendar This Week, From a History of Christo in New York to a Spooky Mausoleum Tour",
+        "url": "https://news.artnet.com/art-world/editors-picks-october-26-2021-2016060",
+        "featured": true
+      },
+      {
+        "title": "Beyond the Canvas: Yalan Wen’s Visionary Integration of Technology and Traditional Art Forms",
+        "url": "https://1883magazine.com/beyond-the-canvas-yalan-wens-visionary-integration-of-technology-and-traditional-art-forms/",
+        "featured": true
+      }
     ]
   }
 };

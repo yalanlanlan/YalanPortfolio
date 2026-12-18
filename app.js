@@ -5,9 +5,9 @@ const CONFIG = {
 };
 const OLD_FAVICON = "data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAn8D//wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wAAAP+fwP//n8D//5/A//8AAAD/AAAA/wAAAP8AAAD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAAAn8D//5/A//+fwP//n8D//wAAAP8AAAD/AAAA/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJ/A//+fwP//n8D//5/A//8AAAD/AAAA/wAAAP8AAAAAAAAAAAAAAAAAAAAAAAAA/wAAAAAAAAAAAAAAAAAAAACfwP//n8D//5/A//+fwP//n8D//wAAAP8AAAD/AAAAAAAAAAAAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AAAA/wAAAOMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//8AAP//AAD+BwAA/gMAAP4DAAD4AwAA/gMAAP4DAADeAwAA398AAN/fAAD//wAA//8AAPj/AAD//wAA//8AAA==";
 
-const PROTECTED_PROJECTS = { "the-water-dancer": "4013460f" };
 const unlockedProjects = new Set();
 const app = document.querySelector("#app");
+if("scrollRestoration" in history)history.scrollRestoration="manual";
 if(window.__prerenderTimer)clearTimeout(window.__prerenderTimer);
 const cache = new Map();
 const state = { projects: [], media: [], links: [], paintings: [], contentOrder: [], about: {}, source: "loading", liveFailed: false };
@@ -20,6 +20,7 @@ const fieldAliases = {
   slug: ["slug", "project_slug", "id"], title: ["title", "project", "name"],
   section: ["section", "type", "portfolio"], category: ["category", "categories", "filter"],
   featured: ["featured"],
+  password: ["password", "project_password", "passcode"],
   show: ["show", "visible", "display", "published", "publish", "顯示", "是否顯示"],
   order: ["order", "sort", "sequence"], year: ["year", "date"],
   medium: ["medium", "media", "material", "materials"], dimensions: ["dimensions", "dimension", "size"],
@@ -242,7 +243,8 @@ function matchesFilter(project, filter) {
   return sectionOf(project)==="Art" ? categories.includes(filter.toLowerCase()) : splitCategories(project).includes(filter);
 }
 function passwordHash(value) { let hash=2166136261; for(const char of value){hash^=char.charCodeAt(0);hash=Math.imul(hash,16777619)} return (hash>>>0).toString(16); }
-function isLocked(slug) { let saved=false; try{saved=sessionStorage.getItem(`yw-unlocked-${slug}`)==="true"}catch{} return Boolean(PROTECTED_PROJECTS[slug]) && !saved && !unlockedProjects.has(slug); }
+function projectPassword(slug) { const project=state.projects.find(item=>sameProject(val(item,"slug"),slug)); return project&&val(project,"password")?"portfolio":""; }
+function isLocked(slug) { const password=projectPassword(slug);let saved=false;try{saved=sessionStorage.getItem(`yw-unlocked-${slug}`)===passwordHash(password)}catch{}return Boolean(password)&&!saved&&!unlockedProjects.has(slug); }
 function sectionOf(row) {
   const s = val(row, "section").toLowerCase();
   return /art|藝術/.test(s) ? "Art" : "Design";
@@ -260,7 +262,7 @@ function navigate(path, project="", options={}){
   renderRoute(renderWithTransition);
 }
 function header(minimal = false) {
-  return `<header class="site-header"><a class="intro-mark ${minimal?"intro-minimal":""}" href="${route("/")}" data-route="/" aria-label="Yalan Wen home"><span class="home-logo" aria-hidden="true"><img src="https://res.cloudinary.com/ez4bug1c/image/upload/v1791139982/logo2.gif" alt=""><img src="https://res.cloudinary.com/ez4bug1c/image/upload/v1791139976/logo2hover.gif" alt=""></span></a>${minimal?`<a class="home-about" href="${route("/about")}" data-route="/about/">About</a>`:""}<button class="menu-button" type="button" aria-expanded="false">Menu</button><button class="menu-backdrop" type="button" aria-label="Close menu"></button><nav class="main-nav ${minimal?"home-menu":""}" aria-label="Main navigation"><a class="menu-star" href="${route("/")}" data-route="/" aria-label="Home">✦</a><a class="nav-design" href="${route("/design")}" data-route="/design/"><small>01</small><strong>Design</strong><span>設計　デザイン　&#x2197;&#xFE0E;</span></a><a class="nav-art" href="${route("/art")}" data-route="/art/"><small>02</small><strong>Art</strong><span>藝術　アート　&#x2197;&#xFE0E;</span></a><a class="nav-about" href="${route("/about")}" data-route="/about/"><small>03</small><strong>About</strong><span></span></a></nav></header>`;
+  return `<header class="site-header"><a class="intro-mark ${minimal?"intro-minimal":""}" href="${route("/")}" data-route="/" aria-label="Yalan Wen home"><span class="home-logo" aria-hidden="true"><img src="https://res.cloudinary.com/ez4bug1c/image/upload/v1791139982/logo2.gif" alt=""><img src="https://res.cloudinary.com/ez4bug1c/image/upload/v1791139976/logo2hover.gif" alt=""></span></a>${minimal?`<a class="home-about" href="${route("/about")}" data-route="/about/">About</a>`:""}<button class="menu-button" type="button" aria-expanded="false">Menu</button><button class="menu-backdrop" type="button" aria-label="Close menu"></button><nav class="main-nav ${minimal?"home-menu":""}" aria-label="Main navigation"><a class="menu-star" href="${route("/")}" data-route="/" aria-label="Home">✦</a><a class="nav-design" href="${route("/design")}" data-route="/design/"><strong>Design</strong><span>設計　デザイン　&#x2197;&#xFE0E;</span></a><a class="nav-art" href="${route("/art")}" data-route="/art/"><strong>Art</strong><span>藝術　アート　&#x2197;&#xFE0E;</span></a><a class="nav-about" href="${route("/about")}" data-route="/about/"><strong>About</strong><span></span></a></nav></header>`;
 }
 function footer() { return `<footer class="site-footer"><span>© ${new Date().getFullYear()} Yalan Wen</span><nav><a href="https://www.instagram.com/yalanlanlan/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.linkedin.com/in/yalan-wen-822058a9/" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:ywen5@sva.edu">Email</a></nav></footer>`; }
 function status() { return state.liveFailed ? `<p class="data-note">Showing the saved archive. Live updates are temporarily unavailable.</p>` : ""; }
@@ -288,7 +290,7 @@ function setupCommon(animate = renderWithTransition) {
 function paintingRows(){return state.paintings.filter(row=>isContentVisible(row)&&artworkUrl(val(row,"url"))).sort((a,b)=>(Number(val(a,"order"))||9999)-(Number(val(b,"order"))||9999))}
 function paintingGallery(){
   const paintings=paintingRows(); if(!paintings.length)return "";
-  return `<article class="paintings-gallery" id="paintings"><div class="painting-grid">${paintings.map((painting,index)=>{const url=artworkUrl(val(painting,"url"));const caption=val(painting,"title")||val(painting,"caption")||`Painting ${index+1}`;return `<button class="painting-card" type="button" data-painting-index="${index}" aria-label="View ${esc(caption)}"><img src="${esc(url)}" alt="${esc(caption)}" loading="lazy"></button>`}).join("")}</div><div class="painting-lightbox" role="dialog" aria-modal="true" aria-label="Painting preview" hidden><button class="painting-close" type="button" aria-label="Close painting"><span>×</span></button><button class="painting-arrow painting-prev" type="button" aria-label="Previous painting"><span>←</span></button><figure><div class="painting-stage"><img alt=""></div><figcaption aria-live="polite"><h2></h2><dl><div><dt>Year</dt><dd data-painting-meta="year"></dd></div><div><dt>Medium</dt><dd data-painting-meta="medium"></dd></div><div><dt>Dimensions</dt><dd data-painting-meta="dimensions"></dd></div></dl></figcaption></figure><button class="painting-arrow painting-next" type="button" aria-label="Next painting"><span>→</span></button></div></article>`;
+  return `<article class="paintings-gallery" id="painting-gallery"><div class="painting-grid">${paintings.map((painting,index)=>{const url=artworkUrl(val(painting,"url"));const caption=val(painting,"title")||val(painting,"caption")||`Painting ${index+1}`;return `<button class="painting-card" type="button" data-painting-index="${index}" aria-label="View ${esc(caption)}"><img src="${esc(url)}" alt="${esc(caption)}" loading="lazy"></button>`}).join("")}</div><div class="painting-lightbox" role="dialog" aria-modal="true" aria-label="Painting preview" hidden><button class="painting-close" type="button" aria-label="Close painting"><span>×</span></button><button class="painting-arrow painting-prev" type="button" aria-label="Previous painting"><span>←</span></button><figure><div class="painting-stage"><img alt=""></div><figcaption aria-live="polite"><h2></h2><dl><div><dt>Year</dt><dd data-painting-meta="year"></dd></div><div><dt>Medium</dt><dd data-painting-meta="medium"></dd></div><div><dt>Dimensions</dt><dd data-painting-meta="dimensions"></dd></div></dl></figcaption></figure><button class="painting-arrow painting-next" type="button" aria-label="Next painting"><span>→</span></button></div></article>`;
 }
 function setupPaintingGallery(){
   const lightbox=document.querySelector(".painting-lightbox");if(!lightbox)return;
@@ -307,7 +309,7 @@ function setupPaintingGallery(){
 
 function renderHome() {
   document.title = "Yalan Wen";
-  app.innerHTML = `<main class="landing">${header(true)}<div id="floating-art" aria-hidden="true"></div><section class="home-intro"><p>Yalan Wen is a Taiwanese visual artist and multidisciplinary designer based in New York City. Her work moves across visual design, motion, computational media, and painting.</p></section><nav class="entry-links" aria-label="Portfolio sections"><a href="${route("/design")}" data-route="/design/"><small>01</small><strong>Design</strong><span>設計　デザイン　&#x2197;&#xFE0E;</span></a><a href="${route("/art")}" data-route="/art/"><small>02</small><strong>Art</strong><span>藝術　アート　&#x2197;&#xFE0E;</span></a></nav>${footer()}</main>`;
+  app.innerHTML = `<main class="landing">${header(true)}<div id="floating-art" aria-hidden="true"></div><section class="home-intro"><p>Yalan Wen is a Taiwanese visual artist and multidisciplinary designer based in New York City. Her work moves across visual design, motion, computational media, and painting.</p></section><nav class="entry-links" aria-label="Portfolio sections"><a href="${route("/design")}" data-route="/design/"><strong>Design</strong><span>設計　デザイン　&#x2197;&#xFE0E;</span></a><a href="${route("/art")}" data-route="/art/"><strong>Art</strong><span>藝術　アート　&#x2197;&#xFE0E;</span></a></nav>${footer()}</main>`;
   // Home navigation should be immediately available when arriving from another
   // route; animating the whole page made the Design / Art links look delayed.
   startMotion(); setupCommon(false);
@@ -333,6 +335,12 @@ function projectPager(project,projects) {
   const card=(item,label,arrow)=>{if(!item)return "";const image=safeUrl(val(item,"cover_image"));return `<a class="project-step project-step-${label.toLowerCase()}" data-project-step="${esc(val(item,"slug"))}" href="${route(base,val(item,"slug"))}">${image?`<img src="${esc(image)}" alt="" loading="lazy" decoding="async">`:""}<span><b>${arrow}</b> ${label}</span><strong>${esc(val(item,"title"))}</strong></a>`};
   return `<nav class="project-pager" aria-label="Adjacent projects">${card(previous,"Previous","←")}${card(next,"Next","→")}</nav>`;
 }
+function projectFacts(project) {
+  const facts=sectionOf(project)==="Art"
+    ? [["Category",val(project,"category")],["Dimensions",val(project,"dimensions")],["Medium",val(project,"medium")]]
+    : [["Deliverables",val(project,"category")],["Client",val(project,"client")],["Role",val(project,"role")]];
+  return [...facts,["Recognition",val(project,"recognition")]].filter(([,value])=>value);
+}
 function archiveProject(project,navigationProjects=[]) {
   const slug=val(project,"slug");
   const isArt=sectionOf(project)==="Art";
@@ -340,7 +348,7 @@ function archiveProject(project,navigationProjects=[]) {
   const image=safeUrl(val(project,"cover_image"));
   const media=state.media.filter(m=>isContentVisible(m)&&mediaMatchesProject(m,slug)&&val(m,"url")).sort((a,b)=>numericOrder(a)-numericOrder(b));
   const links=state.links.filter(link=>isContentVisible(link)&&sameProject(val(link,"project_slug"),slug)&&val(link,"url")).sort((a,b)=>(Number(val(a,"order"))||9999)-(Number(val(b,"order"))||9999));
-  const facts=(isArt?[["Category",val(project,"category")],["Dimensions",val(project,"dimensions")],["Medium",val(project,"medium")]]:[["Deliverables",val(project,"category")],["Client",val(project,"client")],["Role",val(project,"role")]]).filter(x=>x[1]);
+  const facts=projectFacts(project);
   const gallery=slug.toLowerCase()==="paintings"?paintingGallery():"";
   const description=val(project,"description")||val(project,"short_description");
   const blocks={
@@ -358,14 +366,15 @@ function archiveProject(project,navigationProjects=[]) {
 }
 function lockedProject(project,navigationProjects=[]) {
   const slug=val(project,"slug");
-  return `<article class="split-project protected-project" id="project-${esc(slug)}" data-project-section="${esc(slug)}"><div class="protected-project-inner"><header><p>Protected project</p><h1>${esc(val(project,"title"))}</h1></header><form class="password-form" data-project-password="${esc(slug)}"><label for="password-${esc(slug)}">Enter password to view this project</label><div><input id="password-${esc(slug)}" name="password" type="password" autocomplete="current-password" required><button type="submit">View project</button></div><p class="password-error" role="alert" aria-live="polite"></p></form></div>${projectPager(project,navigationProjects)}</article>`;
+  return `<article class="split-project protected-project" id="project-${esc(slug)}" data-project-section="${esc(slug)}"><div class="protected-project-inner"><header><p>Protected project</p><h1>${esc(val(project,"title"))}</h1></header><form class="password-form" data-project-password="${esc(slug)}"><label for="password-${esc(slug)}">Enter password to view this project</label><div><input id="password-${esc(slug)}" name="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required><button type="submit">View project</button></div><p class="password-error" role="alert" aria-live="polite"></p></form></div>${projectPager(project,navigationProjects)}</article>`;
 }
 function setupProjectLocks() {
   document.querySelectorAll("[data-project-password]").forEach(form=>form.addEventListener("submit",event=>{
     event.preventDefault();
     const slug=form.dataset.projectPassword;
     const input=form.elements.password;
-    if(passwordHash(input.value)===PROTECTED_PROJECTS[slug]){unlockedProjects.add(slug);try{sessionStorage.setItem(`yw-unlocked-${slug}`,"true")}catch{}renderRoute()}
+    const expected=projectPassword(slug);
+    if(expected&&input.value.trim()===expected){unlockedProjects.add(slug);try{sessionStorage.setItem(`yw-unlocked-${slug}`,passwordHash(expected))}catch{}renderRoute()}
     else{form.querySelector(".password-error").textContent="Incorrect password. Please try again.";input.select()}
   }));
 }
@@ -437,7 +446,40 @@ function renderArchive(section, requestedSlug="", preservePreferences=false) {
   if(section==="Art"&&!activeSlug&&!mobile)document.querySelector(".split-page").classList.add("art-expanded");
   const railControls=document.createElement("div"),collapseControl=document.querySelector(".collapse-index");railControls.className="index-rail-controls";const closeGlyph=`<svg class="sidebar-glyph sidebar-glyph-close" viewBox="0 0 7.41 7.41" aria-hidden="true"><path class="sidebar-arrow" d="M5.16,3.41c.19-.31.36-.56.5-.83.06-.13.28-.3.05-.44-.15-.09-.29,.04-.39,.16-.42,.47-.88,.9-1.44,1.21-.17,.09-.23,.26-.06,.36.63,.35,1.13,.85,1.62,1.35.09,.09.22,.11.31,.04.13-.09.02-.21-.03-.3-.18-.32-.37-.64-.57-.99,0,0-.12-.19-.12-.26,0-.08.13-.3.13-.3Z"/><rect x=".33" y=".33" width="6.76" height="6.76"/><line x1="2.76" y1=".33" x2="2.76" y2="7.09"/></svg>`;const openGlyph=`<svg class="sidebar-glyph sidebar-glyph-open" viewBox="0 0 7.41 7.41" aria-hidden="true"><path class="sidebar-arrow" d="M4.35,4c-.19,.31-.36,.56-.5,.83-.06,.13-.28,.3-.05,.44.15,.09.29-.04.39-.16.42-.47.88-.9,1.44-1.21.17-.09.23-.26.06-.36-.63-.35-1.13-.85-1.62-1.35-.09-.09-.22-.11-.31-.04-.13,.09-.02,.21.03,.3.18,.32,.37,.64,.57,.99,0,0,.12,.19,.12,.26,0,.08-.13,.3-.13,.3Z"/><rect x=".33" y=".33" width="6.76" height="6.76"/><line x1="2.76" y1=".33" x2="2.76" y2="7.09"/></svg>`;collapseControl.innerHTML=closeGlyph+openGlyph;railControls.append(collapseControl);document.querySelector(".split-index").append(railControls);
   collapseControl.innerHTML=`<svg class="sidebar-glyph sidebar-glyph-single" viewBox="0 0 7.26 7.26" aria-hidden="true"><rect x=".25" y=".25" width="6.76" height="6.76" rx=".67" ry=".67"/><line x1="2.69" y1=".25" x2="2.69" y2="7.01"/></svg>`;
-  const scrollArtTarget=(target,delay=0)=>{if(!target)return;const move=()=>{const detail=document.querySelector(".split-detail");if(!detail||!target.isConnected)return;const locate=()=>target.getBoundingClientRect().top-detail.getBoundingClientRect().top+detail.scrollTop;detail.scrollTo({top:locate(),behavior:"smooth"});setTimeout(()=>{if(!target.isConnected)return;const correction=locate();if(Math.abs(detail.scrollTop-correction)>3)detail.scrollTo({top:correction,behavior:"smooth"})},520)};delay?setTimeout(move,delay):requestAnimationFrame(move)};
+  let artScrollRun=0;
+  const scrollArtTarget=(target,delay=0)=>{
+    if(!target)return;
+    const run=++artScrollRun;
+    const move=()=>{
+      const detail=document.querySelector(".split-detail");
+      const heading=target.querySelector("header h1")||target;
+      if(!detail||!heading.isConnected||run!==artScrollRun)return;
+      // Align the title with the article's normal top breathing room. Sheet
+      // images can load later and change the height of earlier projects, so
+      // re-check after the sidebar transition and lazy media have settled.
+      const locate=()=>Math.max(0,detail.scrollTop+heading.getBoundingClientRect().top-detail.getBoundingClientRect().top-27);
+      const clamp=top=>Math.min(top,Math.max(0,detail.scrollHeight-detail.clientHeight));
+      let expected=clamp(locate());
+      detail.scrollTo({top:expected,behavior:"smooth"});
+      const correct=(behavior="auto")=>{
+        if(run!==artScrollRun||!heading.isConnected)return;
+        // A collapsing gallery can reduce the maximum scroll position. Treat
+        // that browser clamp as layout movement, not as visitor interaction.
+        expected=clamp(expected);
+        // Do not pull the visitor back after they begin scrolling themselves.
+        if(Math.abs(detail.scrollTop-expected)>110)return;
+        const correction=clamp(locate());
+        if(Math.abs(detail.scrollTop-correction)>3){expected=correction;detail.scrollTo({top:correction,behavior})}
+      };
+      setTimeout(()=>correct("smooth"),860);
+      setTimeout(()=>correct("auto"),1550);
+      setTimeout(()=>correct("auto"),2800);
+      detail.querySelectorAll("img").forEach(image=>{
+        if(!image.complete)image.addEventListener("load",()=>setTimeout(correct,0),{once:true});
+      });
+    };
+    delay?setTimeout(move,delay):requestAnimationFrame(move);
+  };
   const scrollMobileTarget=target=>{const heading=target?.querySelector("h1");if(!heading)return;const locate=()=>Math.max(0,scrollY+heading.getBoundingClientRect().top-116);scrollTo({top:locate(),behavior:"smooth"});setTimeout(()=>{if(!heading.isConnected)return;const correction=locate();if(Math.abs(scrollY-correction)>3)scrollTo({top:correction,behavior:"smooth"})},520)};
   const jumpToProject = (project,options={}) => {
     const slug=val(project,"slug");
@@ -512,7 +554,7 @@ function renderArchive(section, requestedSlug="", preservePreferences=false) {
     const paintingMarkup=showPaintings?`<button class="project-row" data-special="paintings" aria-current="false"><span class="row-thumb"><img src="${esc(artworkUrl(val(paintingRows()[0],"url")))}" alt="" loading="lazy"></span><strong>Paintings</strong></button>`:"";
     list.innerHTML = projectMarkup+paintingMarkup||`<div class="empty"><p>No featured projects yet.</p></div>`;
     document.querySelectorAll(".project-row").forEach(button=>{
-      button.onclick=()=>{if(button.dataset.special==="paintings"){document.querySelector(".split-page").classList.remove("art-expanded");requestAnimationFrame(()=>document.querySelector("#paintings")?.scrollIntoView({behavior:"smooth",block:"start"}))}else jumpToProject(all.find(p=>val(p,"slug")===button.dataset.slug))};
+      button.onclick=()=>{if(button.dataset.special==="paintings"){document.querySelector(".split-page").classList.remove("art-expanded");requestAnimationFrame(()=>document.querySelector("#painting-gallery")?.scrollIntoView({behavior:"smooth",block:"start"}))}else jumpToProject(all.find(p=>val(p,"slug")===button.dataset.slug))};
       {
         button.onmouseenter=()=>{const page=document.querySelector(".split-page");const preview=document.querySelector(".hover-preview");if(!page.classList.contains("index-settling")&&!page.classList.contains("sidebar-moving")&&button.dataset.image){preview.querySelector("img").src=button.dataset.image;preview.classList.add("visible")}};
         button.onpointermove=event=>{const preview=document.querySelector(".hover-preview");preview.style.setProperty("--pointer-x",`${event.clientX}px`);preview.style.setProperty("--pointer-y",`${event.clientY}px`)};
@@ -566,7 +608,7 @@ function renderArchive(section, requestedSlug="", preservePreferences=false) {
     try{sessionStorage.setItem("yw-sidebar-collapsed",String(collapsed))}catch{}
     event.currentTarget.setAttribute("aria-expanded",String(!collapsed));event.currentTarget.setAttribute("aria-label",collapsed?"Expand project sidebar":"Collapse project sidebar");document.querySelector(".hover-preview")?.classList.remove("visible");
   };
-  document.querySelector(".expand-index").onclick=()=>{const page=document.querySelector(".split-page"),detail=document.querySelector(".split-detail"),isExpanded=section==="Art"?page.classList.contains("art-expanded"):!page.classList.contains("project-open");page.classList.remove("index-settling");if(isExpanded){if(!activeSlug&&selected){activeSlug=val(selected,"slug");page.classList.add("selection-active");document.querySelectorAll(".project-row").forEach(row=>row.setAttribute("aria-current",String(row.dataset.slug===activeSlug)))}if(section==="Art"){page.classList.remove("art-expanded");const target=document.querySelector(`#project-${CSS.escape(activeSlug)}`);if(target)detail.scrollTo({top:target.offsetTop,behavior:"smooth"})}else{page.classList.add("project-open");detail.innerHTML=archiveProject(selected,all);setupProjectLocks();setupProjectPager()}}else if(section==="Art")page.classList.add("art-expanded");else page.classList.remove("project-open");setView("gallery")};
+  document.querySelector(".expand-index").onclick=()=>{const page=document.querySelector(".split-page"),detail=document.querySelector(".split-detail"),isExpanded=section==="Art"?page.classList.contains("art-expanded"):!page.classList.contains("project-open");page.classList.remove("index-settling");if(isExpanded){if(!activeSlug&&selected){activeSlug=val(selected,"slug");page.classList.add("selection-active");document.querySelectorAll(".project-row").forEach(row=>row.setAttribute("aria-current",String(row.dataset.slug===activeSlug)))}if(section==="Art"){page.classList.remove("art-expanded");const target=document.querySelector(`#project-${CSS.escape(activeSlug)}`);if(target)scrollArtTarget(target)}else{page.classList.add("project-open");detail.innerHTML=archiveProject(selected,all);setupProjectLocks();setupProjectPager()}}else if(section==="Art")page.classList.add("art-expanded");else page.classList.remove("project-open");setView("gallery")};
   if(innerWidth<=650)setView("gallery");else if(["gallery","list"].includes(preferredView))setView(preferredView);else if(requestedSlug)setView("list");
   draw(); setupCommon(); setupProjectLocks(); setupPaintingGallery(); setupArtSummaries(); setupProjectPager(); setupProjectTracking(all); setupActiveProjectScroll(section,all);
   const mobileBackButton=document.querySelector(".mobile-archive-back");
@@ -585,7 +627,7 @@ function renderProject(slug) {
   const image = safeUrl(val(project,"cover_image"));
   const section = sectionOf(project);
   document.title = `${val(project,"title")} — Yalan Wen`;
-  const facts = (section==="Art"?[["Category",val(project,"category")],["Dimensions",val(project,"dimensions")],["Medium",val(project,"medium")]]:[["Deliverables",val(project,"category")],["Client",val(project,"client")],["Role",val(project,"role")]]).filter(x=>x[1]);
+  const facts=projectFacts(project);
   app.innerHTML = `<main>${header()}<article class="work"><header class="work-head"><h1>${esc(val(project,"title"))}</h1><dl>${facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></header>${image?`<figure class="hero-image"><img src="${esc(image)}" alt="${esc(val(project,"title"))}"></figure>`:""}${media.length?`<section class="media-stack">${media.map((m,index)=>mediaHtml(m,index,project)).join("")}</section>`:""}<section class="work-copy"><h2>About</h2><p>${esc(val(project,"description")||val(project,"short_description"))}</p></section>${val(project,"credits")?`<section class="work-copy"><h2>Credits</h2><p>${esc(val(project,"credits"))}</p></section>`:""}<a class="back" href="${route(section==="Art"?"/art":"/design")}">← Back to ${section}</a></article>${footer()}</main>`;
   setupCommon();
 }
@@ -642,6 +684,7 @@ function renderRoute(animate=false,dataRefresh=false){
   else if(path.startsWith("/work/")){const slug=decodeURIComponent(path.slice(6).replace(/\/$/,""));renderProject(slug)}
   else renderNotFound();
   updatePageMeta(path);
+  if(path==="/about/"&&!dataRefresh){const reset=()=>{const html=document.documentElement,previous=html.style.scrollBehavior;html.style.scrollBehavior="auto";scrollTo(0,0);html.style.scrollBehavior=previous};requestAnimationFrame(()=>{reset();requestAnimationFrame(reset)});setTimeout(reset,160)}
   if(resetArchiveScroll){const reset=()=>scrollTo(0,0);requestAnimationFrame(()=>{reset();requestAnimationFrame(reset)});setTimeout(reset,160)}
   if(restoreMobileGrid){let top=0;try{top=Number(sessionStorage.getItem(`yw-${nextArchiveSection.toLowerCase()}-grid-scroll`))||0}catch{}requestAnimationFrame(()=>requestAnimationFrame(()=>{const html=document.documentElement,previous=html.style.scrollBehavior;html.style.scrollBehavior="auto";scrollTo(0,top);html.style.scrollBehavior=previous}))}
   if(dataRefresh){requestAnimationFrame(()=>{scrollTo(0,savedWindowY);const detail=document.querySelector(".split-detail");if(detail)detail.scrollTop=savedDetailTop})}
